@@ -250,6 +250,7 @@ is mapped to `schema:location`, a **transform rule** is applied:
     "schema:addressLocality": "Palma"
   }
 }
+```
 
 ## 11. Screenshots
 <img width="1087" height="696" alt="create_event" src="https://github.com/user-attachments/assets/2a63df4a-124b-44f3-a69a-c0a9e0ce452a" />
