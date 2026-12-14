@@ -258,3 +258,4 @@ is mapped to `schema:location`, a **transform rule** is applied:
 <img width="912" height="796" alt="pipeline_11" src="https://github.com/user-attachments/assets/6c08a5f6-8227-46d1-9dfb-77f8364ae045" />
 <img width="894" height="597" alt="pipeline_12" src="https://github.com/user-attachments/assets/36c1f734-1b49-4103-878d-4c32c709b216" />
 <img width="912" height="668" alt="pipeline_21" src="https://github.com/user-attachments/assets/3bfff444-6c33-4857-a4c9-8910bc7ca858" />
+<img width="893" height="927" alt="portal_event_demorg" src="https://github.com/user-attachments/assets/c5010f01-76b9-4a4e-b6d7-709377bd5eb3" />
