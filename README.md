@@ -251,3 +251,9 @@ is mapped to `schema:location`, a **transform rule** is applied:
   }
 }
 
+## 11. Screenshots
+<img width="1087" height="696" alt="create_event" src="https://github.com/user-attachments/assets/2a63df4a-124b-44f3-a69a-c0a9e0ce452a" />
+<img width="1087" height="747" alt="mapping_demorg" src="https://github.com/user-attachments/assets/63736ddd-28f0-4516-89a7-3cdad64a985f" />
+<img width="912" height="796" alt="pipeline_11" src="https://github.com/user-attachments/assets/6c08a5f6-8227-46d1-9dfb-77f8364ae045" />
+<img width="894" height="597" alt="pipeline_12" src="https://github.com/user-attachments/assets/36c1f734-1b49-4103-878d-4c32c709b216" />
+<img width="912" height="668" alt="pipeline_21" src="https://github.com/user-attachments/assets/3bfff444-6c33-4857-a4c9-8910bc7ca858" />
